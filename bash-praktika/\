@@ -1,0 +1,14 @@
+#!/bin/bash
+
+name=$(cat ./vardai.txt)
+
+if [[ $name == *[dB]* ]]; then
+  for name in $name; do
+    echo "Labas $name"
+  done
+fi
+if [[ $name != *[dB]* ]]; then
+  for name in $name; do
+    echo "viso gero $name"
+  done
+fi
